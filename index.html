@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MediPlus Pharmacy - Branch Directory</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <div class="logo">MediPlus <span>Pharmacy</span></div>
+    <nav class="nav">
+      <a href="#">Home</a>
+      <a href="#">Branches</a>
+      <a href="#">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="intro">
+    <h1>Our Branches</h1>
+    <p>Search by branch name or area, and filter by service.</p>
+  </section>
+
+  <section class="controls">
+    <input id="searchInput" type="search" placeholder="Search by name or area... e.g. Saddar, DHA">
+    <select id="serviceFilter">
+      <option value="All">All Services</option>
+      <option value="Late Night">Late Night</option>
+      <option value="Home Delivery">Home Delivery</option>
+      <option value="Blood Pressure Check">Blood Pressure Check</option>
+    </select>
+    <button id="clearBtn" type="button">Clear Filters</button>
+  </section>
+
+  <p id="resultCount"></p>
+  <div id="grid" class="grid"></div>
+  <div id="emptyState" class="empty" style="display:none;">
+    <h3>No branches found</h3>
+    <p>Try a different search or service filter.</p>
+    <button id="clearBtn2" type="button">Clear Filters</button>
+  </div>
+
+  <section id="detailView" class="detail" style="display:none;"></section>
+</main>
+
+<script src="branches.js"></script>
+</body>
+  </html>
